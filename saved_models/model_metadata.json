@@ -1,0 +1,120 @@
+{
+    "classification": {
+        "best_model": "Stacking Ensemble",
+        "best_metrics": {
+            "accuracy": 0.9760499011857707,
+            "precision": 0.9753489563772682,
+            "recall": 0.9760499011857707,
+            "f1_score": 0.9756423471790487,
+            "roc_auc": 0.9971320550679884
+        },
+        "all_results": {
+            "Logistic Regression": {
+                "accuracy": 0.8571393280632411,
+                "precision": 0.9478728264712256,
+                "recall": 0.8571393280632411,
+                "f1_score": 0.8907799768644947,
+                "roc_auc": 0.9837650055497456
+            },
+            "Random Forest": {
+                "accuracy": 0.8311388339920949,
+                "precision": 0.9379490050838842,
+                "recall": 0.8311388339920949,
+                "f1_score": 0.8714498737538486,
+                "roc_auc": 0.9822160714381769
+            },
+            "XGBoost": {
+                "accuracy": 0.9172307312252964,
+                "precision": 0.9654287160798236,
+                "recall": 0.9172307312252964,
+                "f1_score": 0.9337404310341257,
+                "roc_auc": 0.996053939192298
+            },
+            "XGBoost_Tuned": {
+                "accuracy": 0.9639451581027668,
+                "precision": 0.9744353899434738,
+                "recall": 0.9639451581027668,
+                "f1_score": 0.9674255047431173,
+                "roc_auc": 0.9981620161071213
+            },
+            "RandomForest_Tuned": {
+                "accuracy": 0.9260993083003952,
+                "precision": 0.962320554952645,
+                "recall": 0.9260993083003952,
+                "f1_score": 0.9388706163529377,
+                "roc_auc": 0.994307165971732
+            },
+            "Voting Ensemble": {
+                "accuracy": 0.9702445652173913,
+                "precision": 0.9702422726866883,
+                "recall": 0.9702445652173913,
+                "f1_score": 0.97022910827442,
+                "roc_auc": 0.996497809399979
+            },
+            "Stacking Ensemble": {
+                "accuracy": 0.9760499011857707,
+                "precision": 0.9753489563772682,
+                "recall": 0.9760499011857707,
+                "f1_score": 0.9756423471790487,
+                "roc_auc": 0.9971320550679884
+            }
+        },
+        "num_classes": 3,
+        "class_names": [
+            "Eligible",
+            "High_Risk",
+            "Not_Eligible"
+        ],
+        "class_encoding": {
+            "Eligible": 0,
+            "High_Risk": 1,
+            "Not_Eligible": 2
+        },
+        "preprocessing_type": "tree",
+        "uses_global_label_encoder": true,
+        "timestamp": "2025-11-11 10:47:12"
+    },
+    "regression": {
+        "best_model": "XGBoost",
+        "best_metrics": {
+            "rmse": 840.6828789026581,
+            "mae": 345.3516918210328,
+            "r2_score": 0.9880286189772237,
+            "mape": 11.236054261808476
+        },
+        "all_results": {
+            "Linear Regression": {
+                "rmse": 3182.0427831592096,
+                "mae": 2111.811905081219,
+                "r2_score": 0.8284890402799152,
+                "mape": 136.72280799885806
+            },
+            "Random Forest": {
+                "rmse": 1338.1471154559733,
+                "mae": 556.3572735108925,
+                "r2_score": 0.9696689410885162,
+                "mape": 12.397089481729456
+            },
+            "XGBoost": {
+                "rmse": 840.6828789026581,
+                "mae": 345.3516918210328,
+                "r2_score": 0.9880286189772237,
+                "mape": 11.236054261808476
+            }
+        },
+        "preprocessing_type": "tree",
+        "timestamp": "2025-11-11 10:47:12"
+    },
+    "training_info": {
+        "train_size": 323840,
+        "test_size": 80960,
+        "class_imbalance_handled": true,
+        "class_weights": {
+            "0": 1.812554221587888,
+            "1": 7.715436113692135,
+            "2": 0.43127948199583954
+        },
+        "imbalance_ratio": 17.889643342148524,
+        "label_encoding_method": "GLOBAL_LABEL_ENCODER (consistent across all models)"
+    }
+}

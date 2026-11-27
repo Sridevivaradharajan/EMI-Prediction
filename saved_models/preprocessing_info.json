@@ -1,0 +1,38 @@
+{
+    "engineered_features": [
+        "debt_to_income_ratio",
+        "total_monthly_expenses",
+        "expense_to_income_ratio",
+        "disposable_income",
+        "savings_rate",
+        "credit_utilization",
+        "financial_stability_score",
+        "dependent_ratio",
+        "loan_burden_score",
+        "emergency_buffer_months"
+    ],
+    "excluded_features": [
+        "emi_eligibility",
+        "max_monthly_emi"
+    ],
+    "categorical_encoding": "one_hot",
+    "outlier_treatment": "winsorization_1_99_percentile",
+    "missing_value_imputation": {
+        "numeric": "median",
+        "categorical": "unknown_category"
+    },
+    "label_encoding": {
+        "method": "LabelEncoder",
+        "scope": "GLOBAL (consistent across all models)",
+        "classes": [
+            "Eligible",
+            "High_Risk",
+            "Not_Eligible"
+        ],
+        "encoding": {
+            "Eligible": 0,
+            "High_Risk": 1,
+            "Not_Eligible": 2
+        }
+    }
+}
